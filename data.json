@@ -17,8 +17,8 @@
    "status": "active",
    "created_at": "2026-11-16T17:16:12Z",
    "ends_at": "2027-01-15T17:16:12Z",
-   "last_checked_at": "2026-11-29T09:08:28Z",
-   "next_check_at": "2026-11-29T20:48:28Z",
+   "last_checked_at": "2026-11-29T21:07:05Z",
+   "next_check_at": "2026-11-30T08:47:05Z",
    "google_url": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=CBwQAhoeEgoyMDI3LTAxLTExagcIARIDVlRacgcIARIDQ09LQAFIAXABmAEC&tfu=EgQIARAB",
    "readings": [
     {
@@ -665,6 +665,23 @@
      "via": "MAA",
      "detail": null,
      "checked_at": "2026-11-29T09:08:28Z"
+    },
+    {
+     "status": "ok",
+     "price": 8277,
+     "currency": "INR",
+     "seller": "IndiGo",
+     "sellers": [
+      {
+       "name": "IndiGo",
+       "price": 8277
+      }
+     ],
+     "dep_time": "2027-01-11 18:15",
+     "arr_time": "2027-01-11 23:00",
+     "via": "MAA",
+     "detail": null,
+     "checked_at": "2026-11-29T21:07:05Z"
     }
    ]
   },
@@ -684,8 +701,8 @@
    "status": "active",
    "created_at": "2026-11-16T17:37:17Z",
    "ends_at": "2026-12-16T17:37:17Z",
-   "last_checked_at": "2026-11-29T09:08:37Z",
-   "next_check_at": "2026-11-29T20:48:37Z",
+   "last_checked_at": "2026-11-29T21:07:13Z",
+   "next_check_at": "2026-11-30T08:47:13Z",
    "google_url": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDVlRacgcIARIDQ09LQAFIAXABmAEC&tfu=EgQIARAB",
    "readings": [
     {
@@ -1222,16 +1239,65 @@
      "via": "MAA",
      "detail": null,
      "checked_at": "2026-11-29T09:08:37Z"
+    },
+    {
+     "status": "ok",
+     "price": 8562,
+     "currency": "INR",
+     "seller": "Agoda",
+     "sellers": [
+      {
+       "name": "Agoda",
+       "price": 8497
+      },
+      {
+       "name": "IndiGo",
+       "price": 8562
+      },
+      {
+       "name": "CheapTicket.in",
+       "price": 8567
+      },
+      {
+       "name": "EaseMyTrip",
+       "price": 8617
+      },
+      {
+       "name": "Goibibo",
+       "price": 8667
+      },
+      {
+       "name": "Cleartrip",
+       "price": 8667
+      },
+      {
+       "name": "Trip.com",
+       "price": 8789
+      },
+      {
+       "name": "BudgetAir",
+       "price": 9082
+      },
+      {
+       "name": "Kiwi.com",
+       "price": 9994
+      }
+     ],
+     "dep_time": "2026-12-31 18:15",
+     "arr_time": "2026-12-31 23:00",
+     "via": "MAA",
+     "detail": null,
+     "checked_at": "2026-11-29T21:07:13Z"
     }
    ]
   }
  ],
  "usage": {
-  "2026-11": 108
+  "2026-11": 112
  },
  "next_id": 5,
  "notice": null,
  "has_key": true,
  "source": "Google Flights (via SerpApi)",
- "updated_at": "2026-11-29T09:08:47Z"
+ "updated_at": "2026-11-29T21:07:24Z"
 }
