@@ -17,8 +17,8 @@
    "status": "active",
    "created_at": "2026-11-16T17:16:12Z",
    "ends_at": "2027-01-15T17:16:12Z",
-   "last_checked_at": "2026-12-11T12:43:58Z",
-   "next_check_at": "2026-12-12T00:23:58Z",
+   "last_checked_at": "2026-12-12T02:57:45Z",
+   "next_check_at": "2026-12-12T14:37:45Z",
    "google_url": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=CBwQAhoeEgoyMDI3LTAxLTExagcIARIDVlRacgcIARIDQ09LQAFIAXABmAEC&tfu=EgQIARAB",
    "readings": [
     {
@@ -1090,6 +1090,23 @@
      "via": "MAA",
      "detail": null,
      "checked_at": "2026-12-11T12:43:58Z"
+    },
+    {
+     "status": "ok",
+     "price": 8342,
+     "currency": "INR",
+     "seller": "IndiGo",
+     "sellers": [
+      {
+       "name": "IndiGo",
+       "price": 8342
+      }
+     ],
+     "dep_time": "2027-01-11 18:15",
+     "arr_time": "2027-01-11 23:00",
+     "via": "MAA",
+     "detail": null,
+     "checked_at": "2026-12-12T02:57:45Z"
     }
    ]
   },
@@ -1109,8 +1126,8 @@
    "status": "active",
    "created_at": "2026-11-16T17:37:17Z",
    "ends_at": "2026-12-16T17:37:17Z",
-   "last_checked_at": "2026-12-11T12:44:03Z",
-   "next_check_at": "2026-12-12T00:24:03Z",
+   "last_checked_at": "2026-12-12T02:57:49Z",
+   "next_check_at": "2026-12-12T14:37:49Z",
    "google_url": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDVlRacgcIARIDQ09LQAFIAXABmAEC&tfu=EgQIARAB",
    "readings": [
     {
@@ -2105,17 +2122,34 @@
      "via": "MAA",
      "detail": null,
      "checked_at": "2026-12-11T12:44:03Z"
+    },
+    {
+     "status": "ok",
+     "price": 11360,
+     "currency": "INR",
+     "seller": "IndiGo",
+     "sellers": [
+      {
+       "name": "IndiGo",
+       "price": 11360
+      }
+     ],
+     "dep_time": "2026-12-31 18:15",
+     "arr_time": "2026-12-31 23:00",
+     "via": "MAA",
+     "detail": null,
+     "checked_at": "2026-12-12T02:57:49Z"
     }
    ]
   }
  ],
  "usage": {
   "2026-11": 120,
-  "2026-12": 83
+  "2026-12": 87
  },
  "next_id": 5,
  "notice": null,
  "has_key": true,
  "source": "Google Flights (via SerpApi)",
- "updated_at": "2026-12-11T12:44:08Z"
+ "updated_at": "2026-12-12T02:57:52Z"
 }
