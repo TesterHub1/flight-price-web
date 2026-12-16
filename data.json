@@ -1259,11 +1259,11 @@
    "checks_per_day": 2,
    "currency": "INR",
    "with_sellers": true,
-   "status": "active",
+   "status": "finished",
    "created_at": "2026-11-16T17:37:17Z",
    "ends_at": "2026-12-16T17:37:17Z",
    "last_checked_at": "2026-12-16T09:13:19Z",
-   "next_check_at": "2026-12-16T20:53:19Z",
+   "next_check_at": null,
    "google_url": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDVlRacgcIARIDQ09LQAFIAXABmAEC&tfu=EgQIARAB",
    "readings": [
     {
@@ -2427,5 +2427,5 @@
  "notice": null,
  "has_key": true,
  "source": "Google Flights (via SerpApi)",
- "updated_at": "2026-12-16T09:13:28Z"
+ "updated_at": "2026-12-16T17:50:12Z"
 }
