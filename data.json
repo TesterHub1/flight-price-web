@@ -17,8 +17,8 @@
    "status": "active",
    "created_at": "2026-11-16T17:16:12Z",
    "ends_at": "2027-01-15T17:16:12Z",
-   "last_checked_at": "2026-12-25T14:50:52Z",
-   "next_check_at": "2026-12-26T02:30:52Z",
+   "last_checked_at": "2026-12-26T07:25:10Z",
+   "next_check_at": "2026-12-26T19:05:10Z",
    "google_url": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=CBwQAhoeEgoyMDI3LTAxLTExagcIARIDVlRacgcIARIDQ09LQAFIAXABmAEC&tfu=EgQIARAB",
    "readings": [
     {
@@ -1869,6 +1869,67 @@
      "via": "MAA",
      "detail": null,
      "checked_at": "2026-12-25T14:50:52Z"
+    },
+    {
+     "status": "ok",
+     "price": 8826,
+     "currency": "INR",
+     "seller": "IndiGo",
+     "sellers": [
+      {
+       "name": "IndiGo",
+       "price": 8826
+      },
+      {
+       "name": "CheapTicket.in",
+       "price": 8831
+      },
+      {
+       "name": "Agoda",
+       "price": 8846
+      },
+      {
+       "name": "Goibibo",
+       "price": 8931
+      },
+      {
+       "name": "Cleartrip",
+       "price": 8931
+      },
+      {
+       "name": "Paytm Travel",
+       "price": 8931
+      },
+      {
+       "name": "YATRA",
+       "price": 8931
+      },
+      {
+       "name": "EaseMyTrip",
+       "price": 8931
+      },
+      {
+       "name": "Booking.com",
+       "price": 9352
+      },
+      {
+       "name": "BudgetAir",
+       "price": 9355
+      },
+      {
+       "name": "Gotogate",
+       "price": 10104
+      },
+      {
+       "name": "Flightnetwork",
+       "price": 10104
+      }
+     ],
+     "dep_time": "2027-01-11 18:15",
+     "arr_time": "2027-01-11 23:00",
+     "via": "MAA",
+     "detail": null,
+     "checked_at": "2026-12-26T07:25:10Z"
     }
    ]
   },
@@ -3047,11 +3108,11 @@
  ],
  "usage": {
   "2026-11": 120,
-  "2026-12": 151
+  "2026-12": 153
  },
  "next_id": 5,
  "notice": null,
  "has_key": true,
  "source": "Google Flights (via SerpApi)",
- "updated_at": "2026-12-25T14:51:01Z"
+ "updated_at": "2026-12-26T07:25:18Z"
 }
